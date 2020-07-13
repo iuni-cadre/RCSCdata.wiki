@@ -32,7 +32,7 @@ It contains all columns in /N/project/rcsc/raw_data/2020-07-06/metadata.csv plus
 | Longitudes       	| MAG Longitudes for recorresponding MAG affiliation, delaminated list|
 | GRIDids       	| GRIDids for recorresponding MAG affiliation, delaminated list|
 
-## MAG affiliation tables
+## MAG affiliation table
 - /N/project/rcsc/raw_data/mag-2020-07-02/CORD-19-07-06-map/MAGInstTable.csv
 
 affiliationID	displayName	normalizedName	wiki	paperTotal	citationTotal	Latitude	Longitude	GRIDid
