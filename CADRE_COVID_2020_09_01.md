@@ -2,6 +2,7 @@
 
 ## New! Annotated LitCovid corpus
 - /N/project/rcsc/raw_data/mag-2020-09-01/CORD19-09-01/litcovid2pubtator-2020-09-13.json
+
 For more information, please refer to 
 https://www.ncbi.nlm.nih.gov/research/coronavirus/#data-download
                                 
