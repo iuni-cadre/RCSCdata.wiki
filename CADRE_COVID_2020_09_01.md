@@ -28,6 +28,7 @@ It contains all columns in /N/project/rcsc/raw_data/2020_09_02/metadata.csv plus
 | UID                  	| WoS Paper ID|
 | WoSauthors       	| WoS author display name list|
 | WoSjournal       	| WoS journal display name|
+| pmid_CORD             | "pmidMatch" indicates the WoS record is matched using pmid, other records are matched according to the Levenshtein distance similarities listed below (and thus less accurate)|
 | score_title_0        	| Levenshtein distance similarity ratio for the titles between WoS and CORD-19|
 | score_author_0       	| Levenshtein distance similarity ratio for the author names between WoS and CORD-19|        
 ## MAG affiliation table
