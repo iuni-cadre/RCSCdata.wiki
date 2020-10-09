@@ -45,6 +45,8 @@ It contains additioanl information for MAG insititutions, with the following col
 | normalizedName        | MAG affiliation normalizedName |
 | wiki                  | MAG affiliation wikipedia link |
 | paperTotal            | MAG affiliation paper count in all of MAG |
+| paperFamilyTotal      | MAG affiliation paperFamily count in all of MAG |
+| Iso3166Code           | MAG affiliation Iso3166Code |
 | citationTotal         | MAG affiliation citation count in all of MAG |
 | Latitude       	| MAG Latitude for recorresponding MAG affiliation |
 | Longitude       	| MAG Longitude for recorresponding MAG affiliation |
