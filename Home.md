@@ -1,6 +1,6 @@
 Welcome to the RCSCdata wiki!
 
-[CADRE-COVID-2020-11-27](https://github.com/iuni-cadre/RCSCdata/wiki/CADRE_COVID_2020_11_27)
+[CADRE-COVID-2020-11-27](https://github.com/iuni-cadre/RCSCdata/wiki/CADRE_COVID_2020_11_29)
 
 [CADRE-COVID-2020-09-01](https://github.com/iuni-cadre/RCSCdata/wiki/CADRE_COVID_2020_09_01)
 
