@@ -32,7 +32,7 @@ It contains all columns in /N/project/rcsc/raw_data/2020_12_02/metadata.csv plus
 | score_title_0        	| Levenshtein distance similarity ratio for the titles between WoS and CORD-19|
 | score_author_0       	| Levenshtein distance similarity ratio for the author names between WoS and CORD-19|        
 ## MAG affiliation table
-- /N/project/rcsc/raw_data/mag-2020-09-01/CORD19-09-01/MAGInstTable.csv (also can be found at this GitHub Repo)
+- /N/project/rcsc/raw_data/2020_12_02/MAGInstTable.csv
 
 affiliationID	displayName	normalizedName	wiki	paperTotal	citationTotal	Latitude	Longitude	GRIDid
 
