@@ -1,6 +1,17 @@
 # Data  
+## CORD-19 data set
+- /N/project/rcsc/raw_data/2020_02_03/
 
-## New! Annotated LitCovid corpus
+For more information, please refer to 
+https://www.semanticscholar.org/cord19
+
+## CORD UID mapped to MAG ID
+- /N/project/rcsc/raw_data/2020_02_03/2021-01-25-CORD-UID-MappedTo-2021-01-18-MAG-ID
+
+For more information, please refer to 
+https://github.com/microsoft/mag-covid19-research-examples/blob/master/src/data/releases.md
+
+## Annotated LitCovid corpus
 - /N/project/rcsc/raw_data/2020_02_03/litcovid2pubtator.json
 
 For more information, please refer to 
