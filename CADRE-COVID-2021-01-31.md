@@ -2,7 +2,7 @@
 ## CORD-19 data set
 - /N/project/rcsc/raw_data/2020_02_03/
 
-For more information, please refer to 
+For more information, please refer to (version 2021-01-31)
 https://www.semanticscholar.org/cord19
 
 ## CORD UID mapped to MAG ID
