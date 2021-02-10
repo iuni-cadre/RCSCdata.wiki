@@ -14,7 +14,7 @@ https://github.com/microsoft/mag-covid19-research-examples/blob/master/src/data/
 ## Annotated LitCovid corpus
 - /N/project/rcsc/raw_data/2020_02_03/litcovid2pubtator.json
 
-For more information, please refer to 
+For more information, please refer to (version 2021-02-08)
 https://www.ncbi.nlm.nih.gov/research/coronavirus/
                                 
 ## CORD-MAG-LitCovid-WoS mapping table
